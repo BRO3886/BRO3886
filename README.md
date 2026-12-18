@@ -11,11 +11,11 @@ I build reliable systems and clean human interfaces. Mostly write Go, sometimes 
 
 #### Open source
 
-- **[gtasks](https://github.com/BRO3886/gtasks)** — CLI client for Google Tasks `171 ★`
-- **[rem](https://github.com/BRO3886/rem)** — Fast, native macOS Reminders CLI `154 ★`
-- **[ical](https://github.com/BRO3886/ical)** — Fast, native macOS Calendar CLI `86 ★`
-- **[healthsync](https://github.com/BRO3886/healthsync)** — Apple Health data on your terminal `71 ★`
-- **[go-eventkit](https://github.com/BRO3886/go-eventkit)** — Native macOS Calendar & Reminders bindings for Go (3000x faster than AppleScript) `21 ★`
+- **[gtasks](https://github.com/BRO3886/gtasks)** — CLI client for Google Tasks `175 ★`
+- **[rem](https://github.com/BRO3886/rem)** — Fast, native macOS Reminders CLI `163 ★`
+- **[ical](https://github.com/BRO3886/ical)** — Fast, native macOS Calendar CLI `100 ★`
+- **[healthsync](https://github.com/BRO3886/healthsync)** — Apple Health data on your terminal `74 ★`
+- **[go-eventkit](https://github.com/BRO3886/go-eventkit)** — Native macOS Calendar & Reminders bindings for Go (3000x faster than AppleScript) `23 ★`
 
 #### Writing
 
