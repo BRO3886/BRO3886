@@ -1,6 +1,6 @@
 ## Hey, I'm Sid 👋
 
-Senior software engineer [@Feeble](https://github.com/feebleai). Previously [@Zomato](https://github.com/Zomato), [@Groww](https://github.com/Groww). Grad student at Georgia Tech (OMSCS).
+Senior software engineer. Previously [@Zomato](https://github.com/Zomato), [@Groww](https://github.com/Groww).
 
 I build reliable systems and clean human interfaces. Mostly write Go, sometimes TypeScript. I like building tools I actually use — CLIs for my calendar, reminders, health data, and tasks. If I use it daily, I'll probably rewrite it in Go.
 
